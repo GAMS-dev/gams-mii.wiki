@@ -1,5 +1,3 @@
-# GAMS Model Instance Inspector (MII)
-
 ![image](https://github.com/user-attachments/assets/770992a1-bc74-4495-94f7-eb45d3dd25dd)
 
 ## Load a model
