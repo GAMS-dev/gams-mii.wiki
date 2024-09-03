@@ -25,23 +25,19 @@ Now the MII needs to be installed. If you did not add GAMS to the `PATH` please 
 
 ## Load a model
 
-There are two ways to use the MII to inspect a model instance:
+There are three ways to use the MII to inspect a model instance:
 
-1. Select the `.gms` file to execute in the MII and hit the `Run` button.
-   - This will run the selected `.gms` file with some required command line parameter and the data of the **last** model instance in that file will be openend for inspection.
-2. Select `gamscntr.dat` from a [scratch directory](https://www.gams.com/latest/docs/UG_GamsCall.html#GAMSAOscrdir) of a model that was executed already and hit the `Run` button.
-   - This does not run the model again but just opens the given data for inspection.
-   - The easiest way to generate such a scratch directory is to execute a `.gms` file with the command line parameter [MIIMode](https://www.gams.com/latest/docs/UG_GamsCall.html#GAMSAOmiimode).
+1. Select a `gms` file and click the `Run` button.
+   - This will run the selected `gms` file with some required command line parameters and the data of the **last** model instance, located in the specified scratch directory (`scrdir`), will be opened for inspection.
+   - The way to generate a scratch directory is to execute a `gms` file with the command line parameter [MIIMode](https://www.gams.com/latest/docs/UG_GamsCall.html#GAMSAOmiimode). With the `scrdir` parameter the location of the scratch directory is specified, which is required so that the MII knows where the data is located.
+2. Open a model from the [GAMS Model Library](https://www.gams.com/latest/gamslib_ml/libhtml/index.html) (via `gamslib`)
+   - To load and open a GAMS model from the GAMS Model library the `gamslib` checkbox has to be activated. Furthermore, the name of a model of the library has to be given, e.g. `trnsport.gms` or `copper.gms`.
+   - As mentioned before the `MIIMode` and `scrdir` are required, so that the model instance can be found and displayed.
+3. Select `gamscntr.dat` from a [scratch directory](https://www.gams.com/latest/docs/UG_GamsCall.html#GAMSAOscrdir) of a model that was executed already and click the `Run` button.
+   - This does not run the model again but opens the given model instance for inspection.
+   - When a scratch directory is opened the given command line parameters are ignored.
 
-
-
-Load a gms or scratch directory.
-
-cmd parameters
-
-The process log gives information about the gams run. It informs about the successful completetion or any issue which might occur when running a model or loading a scratch directory.
-
-support single and multi mode
+In both cases the process log gives information about the steps involved to show the model instance. This will include information about a `gams` run, loading a model instance and other information like warnings and possible issues.
 
 ## Utilizing the Search
 
