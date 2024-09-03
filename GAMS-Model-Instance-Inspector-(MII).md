@@ -23,7 +23,7 @@ Now the MII needs to be installed. If you did not add GAMS to the `PATH` please 
   - Open the dmg, e.g. `GAMS_MII-0.4.9-arm_64.dmg`
   - Run the MII by double clicking on the MII icon
 
-## Load a model
+## Loading a model instance
 
 There are three ways to use the MII to inspect a model instance:
 
@@ -41,7 +41,9 @@ In both cases the process log gives information about the steps involved to show
 
 ## Utilizing the Search
 
-Searching the header... searching data yet to be implemented. can use a plain search term or a regular expression, if the later is the case the `Regular Expression` checkbox has to be checked.
+The MII supports searching for labels. This means the headers of the `Blockpic` views are searched. In future versions searching the data might be added as well as searching the `Postopt` view.
+
+The search term can be plain or a regular expression. In the latter case the `Regular Expression` checkbox has to be activated. For complex regular expressions it can be useful to test them before using them. This can be done with the [regex101](https://regex101.com/) online tool.
 
 ## Utilizing the Filter Dialog
 
