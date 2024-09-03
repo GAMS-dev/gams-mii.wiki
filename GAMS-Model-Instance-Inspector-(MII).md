@@ -47,7 +47,11 @@ The search term can be plain or a regular expression. In the latter case the `Re
 
 ## Utilizing the Filter Dialog
 
-usable with any view. will only modify the currently selected view.
+![image](https://github.com/user-attachments/assets/5e8f7a88-8cb6-4c89-a94e-71fb8a034234)
+
+The Filter Dialog can be used to reduce or extend the data shown. For example the `Blockpic` views are usually reduced via the dialog (to select the most valuable data) and the `Postopt` view is empty by default and the Filter Dialog is used to show data the user is interested in (otherwise too much data might be visible).
+
+Depending on the current view some filters may not have an effect, i.e. the view only contains symbol names but no labels or the model does not have certain special values.
 
 ## Predefined Views
 
