@@ -1,6 +1,6 @@
 # GAMS Model Instance Inspector (MII)
 
-![image](https://github.com/user-attachments/assets/977f7e45-0bd6-480e-b373-3ca9391eed01)
+![image](https://github.com/user-attachments/assets/d0c4c80b-1e12-4377-ae0d-3125963231bb)
 
 
 
