@@ -44,7 +44,7 @@ In all the cases the process log gives information about the steps involved to s
 
 ## Utilizing the Search
 
-The MII supports searching for labels. This means the headers of the `Blockpic` views are searched. In future versions searching the data might be added as well as searching the `Postopt` view.
+The MII supports searching for labels. This means the headers of the Blockpic views are searched. In future versions searching the data might be added as well as searching the Postopt view.
 
 The search term can be plain or a regular expression. In the latter case the `Regular Expression` checkbox has to be activated. For complex regular expressions it can be useful to test them before using them. This can be done with the [regex101](https://regex101.com/) online tool.
 
@@ -52,26 +52,24 @@ The search term can be plain or a regular expression. In the latter case the `Re
 
 ![image](https://github.com/user-attachments/assets/5e8f7a88-8cb6-4c89-a94e-71fb8a034234)
 
-The Filter Dialog can be used to reduce or extend the displayed data. For example the `Blockpic` views are usually reduced via the dialog (to select the most valuable data) and the `Postopt` view is empty by default and the Filter Dialog is used to show data the user is interested in (otherwise too much data might be visible).
+The Filter Dialog can be used to reduce or extend the displayed data. For example the Blockpic views are usually reduced via the dialog (to select the most valuable data) and the Postopt view is empty by default and the Filter Dialog is used to show data the user is interested in (otherwise too much data might be visible).
 
 Depending on the current view some filters may not have an effect, i.e. the view only contains symbol names but no labels or the model does not have certain special values.
 
 ## Predefined and Custom Views
 
-The `Predefined Views` give a basic overview about the model instance. These sticky views can be used as a starting point to filter for specific entries or might be saved to create custom views (cloned views). In addition to that Custom Views can be saved as well, so that one view is a starting point for a new view with reduced effort for the filter configuration. Any saved view can also be modified without affecting the view they are derived from. For example this way it is possible to create multiple `Postopt` views, showing different sets of information.
+The Predefined Views give a basic overview about the model instance. These sticky views can be used as a starting point to filter for specific entries or might be saved to create custom views (cloned views). In addition to that Custom Views can be saved as well, so that one view is a starting point for a new view with reduced effort for the filter configuration. Any saved view can also be modified without affecting the view they are derived from. For example this way it is possible to create multiple Postopt views, showing different sets of information.
 
-### Blockpic views
+### Blockpic and Symbol Views
 
-Gives overview about model.
+The Blockpic views give a overview about the model instance. Using the Filter dialog they can be further adjusted or the views context menu is used to create a Symbol view. A Symbol view show information about on or more equations and variables, so that they can be viewed in detail. As any other view the Symbol view can be customized via the Filter Dialog or saved.
 
-Can be used to show a specific symbol combination via the context menu. a new view will be created. this new symbol view can be further modified by using the filter dialog.
+### Postopt View
 
-### Postopt view
-
-The `Postopt` view always starts with an empty view, where the symbols of interest have to be selected. The reason for this design is that for non-trivial models this view may contain too much data, which reduces the usability as well as the performance.
+The Postopt view always starts with an empty view, where the symbols of interest have to be selected. The reason for this design is that for non-trivial models this view may contain too much data, which reduces the usability as well as the performance.
 
 ![image](https://github.com/user-attachments/assets/6c4ab57a-6c2d-433a-9b15-ca0956c8cc25)
 
-It is possible to directly navigate to the Filter Dialog by clicking on the text displayed inside the `Postopt` view. After selecting any symbol name the view will be filled with data.
+It is possible to directly navigate to the Filter Dialog by clicking on the text displayed inside the Postopt view. After selecting any symbol name the view will be filled with data.
 
 
