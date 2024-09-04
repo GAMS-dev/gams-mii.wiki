@@ -56,9 +56,9 @@ The Filter Dialog can be used to reduce or extend the displayed data. For exampl
 
 Depending on the current view some filters may not have an effect, i.e. the view only contains symbol names but no labels or the model does not have certain special values.
 
-## Predefined Views
+## Predefined and Custom Views
 
-All the `Predefined Views` are sticky and can be saved (cloned). These saved views can also be modified without affecting the view the are cloned from. This way you can get multiple `postopt` views, showing you different sets of information. Also `postopt` is not a report... it is a view you can configure. Any view shows a specific type of information.
+The `Predefined Views` give a basic overview about the model instance. These sticky views can be used as a starting point to filter for specific entries or might be saved to create custom views (cloned views). In addition to that Custom Views can be saved as well, so that one view is a starting point for a new view with reduced effort for the filter configuration. Any saved view can also be modified without affecting the view they are derived from. For example this way it is possible to create multiple `Postopt` views, showing different sets of information.
 
 ### Blockpic views
 
@@ -73,9 +73,5 @@ Can be used to show a specific symbol combination via the context menu. a new vi
 This is by design and there is a text that informs the user to configure the view.
 
 The reason for this approach is that the view generation will take some time for large models and the amount of information is too much for the user. The user should select specific symbols and attributes he is interested in.
-
-## Custom Views
-
-Any predefined view can be saved, which is like a clone. Afterwards the view can stay as is or further customized using the Filter Dialog. Also custom views can be saved, which will create anther custom view.
 
 
