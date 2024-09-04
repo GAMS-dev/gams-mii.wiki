@@ -58,7 +58,7 @@ Depending on the current view some filters may not have an effect, i.e. the view
 
 ## Predefined and Custom Views
 
-The Predefined Views give a basic overview about the model instance. These sticky views can be used as a starting point to filter for specific entries or might be saved to create custom views (cloned views). In addition to that Custom Views can be saved as well, so that one view is a starting point for a new view with reduced effort for the filter configuration. Any saved view can also be modified without affecting the view they are derived from. For example this way it is possible to create multiple Postopt views, showing different sets of information.
+The Predefined Views give a basic overview about the model instance. These sticky views can be used as a starting point to filter for specific entries or might be saved to create custom views (cloned views). In addition to that Custom Views can be saved as well, so that one view is a starting point for a new view with reduced effort for the filter configuration. Any saved view can also be modified without affecting the view they are derived from. For example this way it is possible to create multiple Postopt views, showing different sets of information. Please keep in mind that the MII does not yet persist the configuration, i.e. after a restart the configuration has to be done again.
 
 ### Blockpic and Symbol Views
 
