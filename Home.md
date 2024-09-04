@@ -38,8 +38,9 @@ There are three ways to use the MII to inspect a model instance:
 3. Select `gamscntr.dat` from a [scratch directory](https://www.gams.com/latest/docs/UG_GamsCall.html#GAMSAOscrdir) of a model that was executed already and click the `Run` button.
    - This does not run the model again but opens the given model instance for inspection.
    - When a scratch directory is opened the given command line parameters are ignored.
+   - Please keep in mind that sharing scratch directories might not work. The scratch files contain absolute paths of the system the model was executed on, so if the files are moved/shared the paths may not exist and the model instance can not be loaded by the MII.
 
-In both cases the process log gives information about the steps involved to show the model instance. This will include information about a `gams` run, loading a model instance and other information like warnings and possible issues.
+In all the cases the process log gives information about the steps involved to show the model instance. This will include information about a `gams` run, loading a model instance and other information like warnings and possible issues.
 
 ## Utilizing the Search
 
@@ -51,7 +52,7 @@ The search term can be plain or a regular expression. In the latter case the `Re
 
 ![image](https://github.com/user-attachments/assets/5e8f7a88-8cb6-4c89-a94e-71fb8a034234)
 
-The Filter Dialog can be used to reduce or extend the data shown. For example the `Blockpic` views are usually reduced via the dialog (to select the most valuable data) and the `Postopt` view is empty by default and the Filter Dialog is used to show data the user is interested in (otherwise too much data might be visible).
+The Filter Dialog can be used to reduce or extend the displayed data. For example the `Blockpic` views are usually reduced via the dialog (to select the most valuable data) and the `Postopt` view is empty by default and the Filter Dialog is used to show data the user is interested in (otherwise too much data might be visible).
 
 Depending on the current view some filters may not have an effect, i.e. the view only contains symbol names but no labels or the model does not have certain special values.
 
