@@ -62,7 +62,7 @@ The Predefined Views give a basic overview about the model instance. These stick
 
 ### Blockpic and Symbol Views
 
-The Blockpic views give a overview about the model instance. Using the Filter dialog they can be further adjusted or the views context menu is used to create a Symbol view. A Symbol view show information about on or more equations and variables, so that they can be viewed in detail. As any other view the Symbol view can be customized via the Filter Dialog or saved.
+The Blockpic views give an overview about the model instance. Using the Filter dialog they can be further adjusted or the views context menu can be used to create a Symbol view. A Symbol view shows information about one or more equations and variables, so that they can be viewed in detail. As any other view the Symbol view can be customized via the Filter Dialog or saved.
 
 ### Postopt View
 
