@@ -68,10 +68,10 @@ Can be used to show a specific symbol combination via the context menu. a new vi
 
 ### Postopt view
 
-> * [ ] Rows and Columns in `postopt` by default are all deselected. I would suggest that they all be selected so that if the user is still exploring the tool they can get some output. However, when they are all deselected there is no output.
+The `Postopt` view always starts with an empty view, where the symbols of interest have to be selected. The reason for this design is that for non-trivial models this view may contain too much data, which reduces the usability as well as the performance.
 
-This is by design and there is a text that informs the user to configure the view.
+![image](https://github.com/user-attachments/assets/6c4ab57a-6c2d-433a-9b15-ca0956c8cc25)
 
-The reason for this approach is that the view generation will take some time for large models and the amount of information is too much for the user. The user should select specific symbols and attributes he is interested in.
+It is possible to directly navigate to the Filter Dialog by clicking on the text displayed inside the `Postopt` view. After selecting any symbol name the view will be filled with data.
 
 
