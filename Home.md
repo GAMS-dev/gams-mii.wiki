@@ -72,9 +72,9 @@ After defining a search term `Return`/`Enter` has to be pressed to perform the s
 
 ![image](https://github.com/user-attachments/assets/5e8f7a88-8cb6-4c89-a94e-71fb8a034234)
 
-The Filter Dialog can be used to reduce or extend the displayed data. For example the Blockpic views are usually reduced via the dialog (to select the most valuable data) and the Postopt view is empty by default and the Filter Dialog is used to show data the user is interested in (otherwise too much data might be visible).
+The Filter Dialog, opened via `Main Menu > View` or `CTRL + G`,  can be used to reduce or extend the displayed data. For example the Blockpic views are usually reduced via the dialog (to select the most valuable data) and the Postopt view is empty by default and the Filter Dialog is used to show data the user is interested in (otherwise too much data might be visible).
 
-Depending on the current view some filters may not have an effect, i.e. the view only contains symbol names but no labels or the model does not have certain special values.
+Depending on the current view some filters may not have an effect, i.e. the view only contains symbol names but no labels or the model does not have certain special values. The content of the filter dialog tabs is also view depended, e.g it can happen that the `Dimension` tab has no data because it is not available in the current context.
 
 ## Predefined and Custom Views
 
