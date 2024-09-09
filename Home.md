@@ -44,9 +44,13 @@ In all the cases the process log gives information about the steps involved to s
 
 ## Utilizing the Search
 
-The MII supports searching for labels. This means the headers of the Blockpic views are searched. In future versions searching the data might be added as well as searching the Postopt view.
+The MII supports searching for labels. This means the headers of all table based views are searched. In future versions searching the data might be added as well as searching the Postopt view.
 
 The search term can be plain or a regular expression. In the latter case the `Regular Expression` checkbox has to be activated. For complex regular expressions it can be useful to test them before using them. This can be done with the [regex101](https://regex101.com/) online tool.
+
+After defining a search term `Return`/`Enter` has to be pressed to perform the search. If any occurrences of the term have been found they will be shown in the search result view, which is on the right side of the MII.
+
+![image](https://github.com/user-attachments/assets/eecb058a-ecb9-4877-8383-3bb16d218c25)
 
 ## Utilizing the Filter Dialog
 
