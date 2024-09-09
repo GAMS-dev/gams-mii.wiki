@@ -48,7 +48,7 @@ The MII supports searching for labels. This means the headers of all table based
 
 The search term can be plain or a regular expression. In the latter case the `Regular Expression` checkbox has to be activated. For complex regular expressions it can be useful to test them before using them. This can be done with the [regex101](https://regex101.com/) online tool.
 
-After defining a search term `Return`/`Enter` has to be pressed to perform the search. If any occurrences of the term have been found they will be shown in the search result view, which is on the right side of the MII.
+After defining a search term `Return`/`Enter` has to be pressed to perform the search. If any occurrences of the term have been found they will be shown in the search result view, which is on the right side of the MII. Any entries of the result view can be selected by clicking on it. This will highlight the column or row related to the entry.
 
 ![image](https://github.com/user-attachments/assets/eecb058a-ecb9-4877-8383-3bb16d218c25)
 
