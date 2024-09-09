@@ -92,4 +92,4 @@ The Postopt view always starts with an empty view, where the symbols of interest
 
 It is possible to directly navigate to the Filter Dialog by clicking on the text displayed inside the Postopt view. After selecting any symbol name the view will be filled with data.
 
-
+![image](https://github.com/user-attachments/assets/c7a6b1df-0a1f-4bfd-9eb8-3f54cb4f2c81)
